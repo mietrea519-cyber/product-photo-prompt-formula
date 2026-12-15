@@ -1,7 +1,7 @@
 import os
 
-ENTRY = """FORMULA: Studio e-commerce photo of [product: color+material], centered on [surface] against seamless [background color] backdrop, [angle: 3/4|front|top-down] view, [lens: 85mm f/8] tack-sharp, [lighting: softbox left + fill right], soft natural shadow, true colors, clean minimal style, no text/logo/props/hands, square crop, high detail.
-EXAMPLE: Studio e-commerce photo of matte sage ceramic mug, centered on pale oak surface against seamless warm-white backdrop, 3/4 view, 85mm f/8 tack-sharp, softbox left + fill right, soft natural shadow, true colors, clean minimal style, no text/logo/props/hands, square crop, high detail."""
+ENTRY = """FORMULA: Studio e-commerce photo of [product: color+material+finish], centered, fills 70% of square frame, on [surface] against seamless [background] backdrop; [angle: 3/4|front|top-down] view, [lens: 85mm, f/8] tack-sharp, undistorted; [lighting: large softbox upper-left + weak fill right], soft shadow beneath, no glare; true colors, [style: clean minimal], no text/logo/props/hands.
+EXAMPLE: Studio e-commerce photo of matte sage glazed ceramic mug, centered, fills 70% of square frame, on pale oak surface against seamless warm-white backdrop; 3/4 view, 85mm, f/8 tack-sharp, undistorted; large softbox upper-left + weak fill right, soft shadow beneath, no glare; true colors, clean minimal style, no text/logo/props/hands."""
 
 
 def main():
